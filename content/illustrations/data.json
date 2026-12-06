@@ -1,5 +1,15 @@
 [
   {
+    "id": "christmas-workshop-poster",
+    "title": "Christmas Workshop Poster",
+    "dominantColor": "#5A1424",
+    "palette": ["#5A1424", "#F8F8EE", "#D9B98A", "#F26440"],
+    "variations": {
+      "large": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/christmas_workshop_poster/christmas_workshop_poster_large.jpg",
+      "thumbnail": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/christmas_workshop_poster/christmas_workshop_poster_large.jpg"
+    }
+  },
+  {
     "id": "person-desk-headphones",
     "title": "Person Desk Headphones",
     "dominantColor": "#7997F2",
