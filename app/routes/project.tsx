@@ -1,7 +1,5 @@
-import Tag from '~/components/modules/Projects/Tag';
 import projectsRawData from '@content/projects/data.json';
-import ProjectList from '~/components/modules/Projects/ProjectList';
-import style from './project.module.css';
+import ProjectsPage from '~/components/modules/Projects/ProjectsPage';
 
 export interface TagData {
   name: string;
@@ -29,13 +27,5 @@ export interface ProjectsCollection {
 
 const data = projectsRawData as ProjectsCollection;
 
-const Projects = () => {
-  const { projects, tags } = data;
-  return (
-    <div className="content">
-      <h1>Projects</h1>
-      <ProjectList projects={projects} tags={tags} />
-    </div>
-  );
-};
+const Projects = () => <ProjectsPage projects={data.projects} tags={data.tags} />;
 export default Projects;
