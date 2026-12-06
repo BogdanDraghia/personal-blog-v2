@@ -1,4 +1,4 @@
-import BlogList from '~/components/modules/Blog/BlogList';
+import BlogPage from '~/components/modules/Blog/BlogPage';
 import type { Route } from './+types/blog';
 import { findAllPosts, type MdxModule } from '~/utils/blog';
 import type { BlogItemProps } from '~/components/modules/Blog/BlogItem';
@@ -15,12 +15,5 @@ export function loader() {
 }
 
 export default function Blog({ loaderData }: Route.MetaArgs) {
-  const { posts } = loaderData;
-
-  return (
-    <div className="content">
-      <h1>Blog</h1>
-      <BlogList posts={posts} />
-    </div>
-  );
+  return <BlogPage posts={loaderData.posts} />;
 }
