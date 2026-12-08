@@ -1,6 +1,12 @@
 .illustrationList {
+  --row-height: 250px;
+  --max-card-height: 450px;
+
   margin-top: 50px;
+  width: 100%;
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
+  gap: 30px;
+  /* Only matters for a row that can't fill the width (its cards hit max-width). */
+  justify-content: center;
 }

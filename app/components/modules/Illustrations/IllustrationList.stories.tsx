@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { fn } from 'storybook/test';
-import { sampleIllustrations } from '~/stories/fixtures';
+import { sampleIllustrations, sampleMixedIllustrations } from '~/stories/fixtures';
 import IllustrationList from './IllustrationList';
 
 const meta = {
@@ -13,3 +13,4 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
 export const SingleItem: Story = { args: { illustrations: sampleIllustrations.slice(0, 1) } };
+export const MixedAspectRatios: Story = { args: { illustrations: sampleMixedIllustrations } };

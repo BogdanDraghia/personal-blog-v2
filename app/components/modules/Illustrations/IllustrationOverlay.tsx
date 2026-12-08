@@ -19,12 +19,14 @@ const IllustrationOverlay = ({ isOpen, onClose, illustration }: IllustrationOver
         <Overlay className={styles.illustrationOverlay} />
         <Content
           className={styles.overlayContent}
-          onOpenAutoFocus={(event) => {
+          onCloseAutoFocus={(event) => {
             event.preventDefault();
+            document.getElementById(`illustration-${illustration.id}`)?.focus();
           }}
         >
-          <Description style={{ display: 'none' }}>
-            View illustration details and color palette
+          <Title className={styles.visuallyHidden}>{illustration.title}</Title>
+          <Description className={styles.visuallyHidden}>
+            View illustration and color palette
           </Description>
           <Close className={styles.closeHelperCross} aria-label="Close illustration">
             <span style={{ transform: 'rotate(45deg)' }} />

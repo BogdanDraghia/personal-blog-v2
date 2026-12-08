@@ -13,6 +13,8 @@ export interface IllustrationData {
   title: string;
   dominantColor: string;
   palette: string[];
+  imageWidth?: number;
+  imageHeight?: number;
   variations: IllustrationImageVariations;
 }
 
@@ -32,7 +34,7 @@ const Illustrations = () => {
   };
 
   return (
-    <div className="content">
+    <div className="content content-full-width">
       <h1>Illustrations</h1>
       <IllustrationList onItemClick={handleOpenOverlay} illustrations={illustrations} />
       {currentItem && (

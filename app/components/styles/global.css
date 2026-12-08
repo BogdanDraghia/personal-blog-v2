@@ -12,6 +12,10 @@
   flex-direction: column;
 }
 
+.content-full-width {
+  width: 100%;
+}
+
 @media (max-width: 768px) {
   .center-section {
     width: 100%;
