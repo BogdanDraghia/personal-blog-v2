@@ -57,3 +57,24 @@ export const sampleIllustrations: IllustrationData[] = [
     variations: { large: '/images/projects/products-vector/products-vector.png' },
   },
 ];
+
+// Square and wide cards, to check that each card keeps its image's shape.
+export const sampleMixedIllustrations: IllustrationData[] = [
+  ...sampleIllustrations,
+  {
+    id: 'sample-wide',
+    title: 'Sample wide banner',
+    dominantColor: '#2496ED',
+    palette: ['#2496ED'],
+    imageWidth: 750,
+    imageHeight: 250,
+    variations: { large: '/images/blog/docker-wsl/docker-wsl-cover.jpg' },
+  },
+  {
+    id: 'sample-square',
+    title: 'Sample square',
+    dominantColor: '#E8C29A',
+    palette: ['#E8C29A'],
+    variations: { large: '/images/projects/pipes/pipes.png' },
+  },
+];

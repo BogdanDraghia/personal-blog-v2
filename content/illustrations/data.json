@@ -1,9 +1,23 @@
 [
   {
+    "id": "man-with-flower",
+    "title": "Man with Flower",
+    "dominantColor": "#F7C1C0",
+    "palette": ["#F7C1C0", "#811110", "#FFFFFF", "#E2C924"],
+    "imageWidth": 1250,
+    "imageHeight": 1666,
+    "variations": {
+      "large": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/man_with_flower/man_with_flower_large.jpg",
+      "thumbnail": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/man_with_flower/man_with_flower_large.jpg"
+    }
+  },
+  {
     "id": "christmas-workshop-poster",
     "title": "Christmas Workshop Poster",
     "dominantColor": "#5A1424",
     "palette": ["#5A1424", "#F8F8EE", "#D9B98A", "#F26440"],
+    "imageWidth": 1190,
+    "imageHeight": 1521,
     "variations": {
       "large": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/christmas_workshop_poster/christmas_workshop_poster_large.jpg",
       "thumbnail": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/christmas_workshop_poster/christmas_workshop_poster_large.jpg"
@@ -84,6 +98,8 @@
     "title": "Phone animation",
     "dominantColor": "#F24484",
     "palette": [],
+    "imageWidth": 1280,
+    "imageHeight": 720,
     "variations": {
       "large": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/phone_animation/phone_animation_large.gif",
       "thumbnail": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/phone_animation/phone_animation_large.gif"
@@ -139,7 +155,6 @@
       "thumbnail": "https://s3.eu-central-1.amazonaws.com/cdn.bogdandraghia.com/illustrations/dog_cookies/dog_cookies_large.jpg"
     }
   },
-
   {
     "id": "reyes-magos",
     "title": "Reyes Magos",
